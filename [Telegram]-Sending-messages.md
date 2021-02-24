@@ -10,4 +10,4 @@
 5. Click tot the "Send message" button
 6. Pay attention to the sent message
 
-## Attachment: ![Альтернативный текст](file:///Users/antonkrilov/Desktop/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202021-02-24%20%D0%B2%2011.20.47.png)
+![](https://ibb.co/DK0q2qW)
